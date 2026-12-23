@@ -33,6 +33,7 @@ cut -f 2 SETS.txt | uniq | head -n 20 > plot_order.txt
 ruby ../plot_d.rb SETS_BBAA.txt plot_order.txt 0.2 heatmap_Dstat.svg
 ```
 
+---
 
 ### Set-up
 Following Installation instructions from GitHub documentation:
